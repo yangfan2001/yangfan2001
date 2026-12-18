@@ -1,33 +1,14 @@
-# Hi there 👋 I'm Fan (Frank) Yang  
+# Fan (Frank) Yang
 
-🎓 MSCS @ **New York University**  
-💻 Backend Engineer @ **MenuSifu** (ex-**eBay**, NYU IT, Welight Tech)  
-🏋️ Fitness enthusiast & lifelong learner  
+I'm a **Software Development Engineer at Amazon Web Services** based in New York City. I work on backend systems and data pipelines. I like figuring out how to keep data fresh when events arrive late, get delivered twice, or need to be replayed.
 
-### 🚀 What I’m working on
-Building and optimizing **data pipelines & reporting systems** at MenuSifu, powering near real-time analytics for **15,000+ restaurants** (~20M+ orders/month).  
+### Selected work
 
-### 🛠️ Tech Stack
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?logo=c%2b%2b&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=mysql&logoColor=white)  
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?logo=express&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
-![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?logo=django&logoColor=white)  
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?logo=redis&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+- **MenuSifu** · I built a pipeline that brought orders from 15,000+ point-of-sale devices into restaurant dashboards. I cut p95 sync time from **2 minutes to about 10 seconds** and added checkpoints so processing could resume after a restart.
+- **NYU IT** · I worked on [NYU’s data portal](https://data.nyu.edu/) for 3,000+ users. I improved search performance by rebuilding MySQL indexes and tuning queries across millions of rows.
 
-### 📫 How to reach me
-- Email: **yangfan200158@gmail.com**  
-- LinkedIn: [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fanyang2001/)  
+I work mostly with **TypeScript, Node.js, Python, SQL, MongoDB, and AWS**. I earned my MS in Computer Science at NYU and my BE in Computer Science at Tongji University.
 
-### ⚡ Fun fact
-💡 Code by day, deadlifts by night 🏋️ — optimizing both **systems and strength** with consistency.  
+Outside work, you’ll often find me at the gym working on my deadlift.
+
+[LinkedIn](https://www.linkedin.com/in/fanyang2001/) · [Email](mailto:yangfan200158@gmail.com)
